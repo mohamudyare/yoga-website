@@ -1,0 +1,227 @@
+
+
+body {
+         font-family: "Heebo", sans-serif;
+}
+
+img {
+     width: 100%;
+}
+
+.container {
+            width: 1110px;
+            margin: 0 auto;
+            margin-top: 100px;
+
+}
+
+.grid-container {
+                display: grid;
+                grid-template-columns: repeat(3,1fr);
+                gap: 40px;
+}
+
+
+.main {
+        grid-column: 1 / span 2;
+     
+}
+
+.blog {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+}
+
+
+.blog img {
+            width: 222.791px;
+            height: 155.891px;
+}
+
+
+.blog-info h2 {
+                font-family: "Roboto", sans-serif;
+                font-size: 22px;
+                line-height: 29px;
+                font-weight: 400; 
+                 color: #111;
+
+}
+
+.blog-info h2:hover {
+    color: #5eb7ed;
+    cursor: pointer;
+}
+
+
+.author-blog .name {
+                    font-size: 11px;
+                    line-height: 11px;
+                    font-weight: 700;
+                    color:  #000;
+}
+
+
+/* .author-blog .line {
+            font-size: 11px;
+            line-height: 11px;
+            font-weight: 400;
+            color: #767676;
+} */
+
+/* qaabkan waa marka 2class hal desing wada qadanyaan ayaa isticmalaysaa
+qaabkaa korana waa isticmaali kartaa  */
+
+.author-blog  .date ,.line {
+                  font-size: 11px;
+                  line-height: 11px;
+                  font-weight: 400;
+                  color: #767676;
+}
+
+
+.blog-info p {
+                font-size: 13px;
+                line-height: 21px;
+                font-weight: 400;
+                color: #767676;
+}
+
+
+
+.tob-bar {
+          border-bottom:  2px solid #222222;
+          padding: 3px 0;
+}
+
+
+.tob-bar span {
+                background-color: #222222;
+                color: white;
+                font-size: 14px;
+                line-height: 17px;
+                font-weight: 400;
+                padding: 5px 10px;
+                text-transform: uppercase;
+}
+
+
+.side-bar .adver {
+                display: flex;
+                justify-content: center;
+                margin-right: 40px;
+}
+
+
+.adver span {
+            font-size: 10px;
+            line-height: 21px;
+            font-weight: 400;
+            color: #767676;
+            padding: 1px;
+}
+
+
+.side-bar .image {
+        background: url("https://demo.tagdiv.com/newspaper_pro/wp-content/uploads/2019/10/newspaper-rec300d.jpg.webp") center / cover no-repeat;
+        width: 342px;
+        height: 250px;
+}
+
+
+
+.top-side {
+        border-bottom: 2px solid #8954c1;
+        padding: 3px 0;
+        margin-top: 70px;
+
+}
+
+
+.top-side span {
+                 background-color: #8954c1;
+                color: white;
+                font-size: 14px;
+                line-height: 17px;
+                font-weight: 400;
+                padding: 5px 10px;
+                text-transform: uppercase;
+}
+
+
+.side-blog h2 {
+                   font-family: "Roboto", sans-serif;
+                font-size: 22px;
+                line-height: 29px;
+                font-weight: 400; 
+                 color: #111;
+                 margin-top: 60px;
+}
+
+
+.side-blog h2:hover {
+        color: #8954c1;
+        cursor: pointer;
+}
+
+
+.side-info {
+        display: flex;
+        justify-content: space-between;
+}
+
+
+.side-info .number {
+                background-color: black;
+                color: white;
+                font-size: 10px;
+                line-height: 12px;
+                font-weight: 600;
+                padding: 5px;
+}
+
+
+.image-down {
+         background: url("https://demo.tagdiv.com/newspaper_pro/wp-content/uploads/2019/08/59-485x360.jpg.webp") center / cover no-repeat;
+         width: 342px;
+         height: 162px;
+         margin-top: 20px;
+}
+
+
+ .side-blog p {
+                font-size: 13px;
+                line-height: 21px;
+                font-weight: 400;
+                color: #767676;
+ }
+
+
+
+ .position {
+       
+        position: relative;
+ }
+
+ .position  .recipe {
+        position: absolute;
+        bottom: 0.7px;
+      
+ }
+
+
+ .recipe{
+        font-size: 10px;
+        line-height: 10px;
+        font-weight: 600;
+        color: #fff;
+        background-color: #222222;
+        padding: 3px 8px;
+ }
+
+
+ .recipe:hover{
+        background-color: #8954c1;
+        cursor: pointer;
+ }
